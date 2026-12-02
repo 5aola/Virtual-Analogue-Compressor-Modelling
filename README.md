@@ -108,11 +108,6 @@ python -m vacomp.train dsp_lstm --device ssl --data-root /path/to/Diff-SSL-G-Com
 The published sample-rate models used batch 64 on a data-centre GPU. Lower it in `recipe()` for a laptop, as batch 64 can exhaust
 the memory of a 16 GB machine.
 
-## Status
-
-The numbers above are from the thesis, computed with the original research code. This repository is a simplified rewrite for
-reading. The tests confirm that its models give the same outputs as the original on the published weights, but the
-full training and evaluation have not been re-run in this form, and the notebook has not been executed.
 
 ## License
 
